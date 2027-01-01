@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.header {
+  height: 80px;
+  background-color: black;
+}
+.nav {
+  height: 80px;
+  width: 1200px;
+  background-color: skyblue;
+}
+.main {
+  height:2000px;
+  width: 1200px;
+  background-color: green;
+}
+.footer {
+  height: 80px;
+  background-color: purple;
+}
+.container {
+  margin: 0 auto;
+}
